@@ -1,0 +1,25 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AWSCloudTrailCreateLogStream2014110",
+      "Effect": "Allow",
+      "Action": [
+        "logs:CreateLogStream"
+      ],
+      "Resource": [
+        "arn:aws:logs:us-east-1:789481021665:log-group:aws-cloudtrail-logs-789481021665-ee23049a:log-stream:789481021665_CloudTrail_us-east-1*"
+      ]
+    },
+    {
+      "Sid": "AWSCloudTrailPutLogEvents20141101",
+      "Effect": "Allow",
+      "Action": [
+        "logs:PutLogEvents"
+      ],
+      "Resource": [
+        "arn:aws:logs:us-east-1:789481021665:log-group:aws-cloudtrail-logs-789481021665-ee23049a:log-stream:789481021665_CloudTrail_us-east-1*"
+      ]
+    }
+  ]
+}
